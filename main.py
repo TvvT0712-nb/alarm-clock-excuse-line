@@ -32,6 +32,9 @@ CANDIDATES = [
     ("I rang, you groaned, the pillow won the election, and I was "
      "demoted to background music.",
      (5, 4, 5, 5, 5)),
+    ("I kept my promise at six; you kept yours to nobody, then asked me "
+     "to lie about the time.",
+     (5, 4, 5, 5, 4)),
 ]
 
 
